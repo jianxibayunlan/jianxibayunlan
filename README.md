@@ -24,17 +24,19 @@
 
 <div align="center">
 
-| <img src="assets/pet-fish.png" width="90"> | <img src="assets/pet-claude.png" width="90"> | <img src="assets/pet-gpt.png" width="90"> | <img src="assets/pet-gemini.png" width="90"> |
+| <img src="assets/pet-fish.gif" width="90"> | <img src="assets/pet-claude.gif" width="90"> | <img src="assets/pet-gpt.gif" width="90"> | <img src="assets/pet-gemini.gif" width="90"> |
 |:---:|:---:|:---:|:---:|
 | **肥鱼** | **Claude 娘** | **GPT 娘** | **Gemini 娘** |
 | 爱吃白饭 | 温柔克制 | 工整条理 | 活泼话痨 |
 
-| <img src="assets/pet-kimi.png" width="90"> | <img src="assets/pet-code.png" width="90"> | <img src="assets/pet-star.png" width="90"> | <img src="assets/pet-tea.png" width="90"> |
+| <img src="assets/pet-kimi.gif" width="90"> | <img src="assets/pet-code.gif" width="90"> | <img src="assets/pet-star.gif" width="90"> | <img src="assets/pet-tea.gif" width="90"> |
 |:---:|:---:|:---:|:---:|
 | **Kimi 娘** | **码片** | **星笺** | **茶澄** |
 | 沉稳长情 | 代码能手 | 星空信使 | 治愈担当 |
 
 </div>
+
+> 🛡️ **先叠个甲**：插件里的 AI 娘宠物，整个制作过程很抽象（豆包生图、Muse 写提示词），将就看；有能力的可以自己动手改。码片、星笺、茶澄三个原创角色是 Muse 做的，我只负责观察和审批。**插件本身是原创。**有人吐槽，先看这段 😅
 
 ## ✨ 我在做什么
 
