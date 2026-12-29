@@ -18,6 +18,8 @@
 
 **[肥鱼异世界 · DSH Go 像素宠物插件](https://github.com/jianxibayunlan/feiyu-isekai-dsh-go)** —— 8 位 AI 娘像素宠物住进 DSH Go，站在插件实时界面上跟随互动，头顶气泡显示正在做什么。简化界面版 0.5.0 首屏一屏，宠物可点击、拖动、换人、喂饭。
 
+🌐 肥鱼异世界官网（大肥鱼世界）：[fatfish.world](https://fatfish.world)
+
 - 👧 8 位 AI 娘按中文社区设定逐只重画：肥鱼、Claude 娘、GPT 娘、Gemini 娘、Kimi 娘、码片、星笺、茶澄
 - 💬 气泡接真实状态，点击互动、好感度、6 套主题颜色
 - 🐾 附官方格式宠物包，聊天页也能跟随
